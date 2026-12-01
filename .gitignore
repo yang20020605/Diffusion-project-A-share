@@ -1,0 +1,21 @@
+# Market data and experiment outputs
+/data/
+/runs/
+*.parquet
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration
+.env
+.env.*
