@@ -1,0 +1,3 @@
+checkpoints/**/predictor.txt binary
+checkpoints/**/*.pt binary
+results/**/*.parquet binary

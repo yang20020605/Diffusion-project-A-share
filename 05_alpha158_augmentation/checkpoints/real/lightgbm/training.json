@@ -1,0 +1,55 @@
+{
+  "trees_trained": 300,
+  "selected_trees": 275,
+  "best_validation_rank_ic": 0.04736265094905629,
+  "history": [
+    {
+      "trees": 25,
+      "validation_rank_ic": 0.04269003544134367
+    },
+    {
+      "trees": 50,
+      "validation_rank_ic": 0.04357158398357086
+    },
+    {
+      "trees": 75,
+      "validation_rank_ic": 0.04491545554402101
+    },
+    {
+      "trees": 100,
+      "validation_rank_ic": 0.04432104888006963
+    },
+    {
+      "trees": 125,
+      "validation_rank_ic": 0.0452680180944082
+    },
+    {
+      "trees": 150,
+      "validation_rank_ic": 0.04526019957945498
+    },
+    {
+      "trees": 175,
+      "validation_rank_ic": 0.046694294838938104
+    },
+    {
+      "trees": 200,
+      "validation_rank_ic": 0.04631862974276769
+    },
+    {
+      "trees": 225,
+      "validation_rank_ic": 0.047199286080681586
+    },
+    {
+      "trees": 250,
+      "validation_rank_ic": 0.047001799403813244
+    },
+    {
+      "trees": 275,
+      "validation_rank_ic": 0.04736265094905629
+    },
+    {
+      "trees": 300,
+      "validation_rank_ic": 0.04735719788194434
+    }
+  ]
+}

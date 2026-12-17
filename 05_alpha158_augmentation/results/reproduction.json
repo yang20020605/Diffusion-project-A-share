@@ -1,0 +1,64 @@
+{
+  "training_dataset_id": "d6653ea7ea6e4b3d928ba5888cc4c3e1",
+  "evaluation_dataset_id": "5cc78aeb84644a3bb3646f6aa7cdabfc",
+  "device": "cuda",
+  "tf32": true,
+  "validation_checks": {
+    "real/lightgbm": {
+      "rows": 60672,
+      "correlation": 1.0,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "exact": true
+    },
+    "real/mlp": {
+      "rows": 60672,
+      "correlation": 0.9999999997224369,
+      "max_abs_error": 0.0003783106803894043,
+      "mean_abs_error": 2.2506556976665173e-07,
+      "exact": false
+    },
+    "gaussian/lightgbm": {
+      "rows": 60672,
+      "correlation": 0.9999999999999999,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "exact": true
+    },
+    "gaussian/mlp": {
+      "rows": 60672,
+      "correlation": 0.9999999996829048,
+      "max_abs_error": 0.0002917945384979248,
+      "mean_abs_error": 3.3729251882823713e-07,
+      "exact": false
+    },
+    "diffusion/lightgbm": {
+      "rows": 60672,
+      "correlation": 1.0,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "exact": true
+    },
+    "diffusion/mlp": {
+      "rows": 60672,
+      "correlation": 0.999999999193154,
+      "max_abs_error": 0.0004342198371887207,
+      "mean_abs_error": 7.218279532463396e-07,
+      "exact": false
+    },
+    "label_diffusion/lightgbm": {
+      "rows": 60672,
+      "correlation": 1.0,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "exact": true
+    },
+    "label_diffusion/mlp": {
+      "rows": 60672,
+      "correlation": 0.9999999997834516,
+      "max_abs_error": 0.00024211406707763672,
+      "mean_abs_error": 1.4729927517945253e-07,
+      "exact": false
+    }
+  }
+}
