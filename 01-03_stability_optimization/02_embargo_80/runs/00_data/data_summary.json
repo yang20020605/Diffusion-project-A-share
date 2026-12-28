@@ -1,0 +1,130 @@
+{
+  "source": "/root/Project/data/ashare_daily_2015_2025_filtered_20p5.parquet",
+  "symbols": 2672,
+  "first_date": "2015-01-05",
+  "last_date": "2025-12-31",
+  "train_end": "2021-12-31",
+  "val_end": "2023-12-31",
+  "context": 60,
+  "splits": {
+    "train": {
+      "dates": 1625,
+      "valid_returns": 3390324,
+      "one_day_windows": 2902768,
+      "twenty_day_windows": 2775998
+    },
+    "validation": {
+      "dates": 404,
+      "valid_returns": 1076163,
+      "one_day_windows": 1050399,
+      "twenty_day_windows": 993661
+    },
+    "test": {
+      "dates": 485,
+      "valid_returns": 1270381,
+      "one_day_windows": 1242990,
+      "twenty_day_windows": 1185424
+    }
+  },
+  "missing_return_fraction": 0.13795156508225134,
+  "train_return_quantiles": {
+    "0.01": -0.10505827829241753,
+    "0.05": -0.04894261434674263,
+    "0.5": 0.0,
+    "0.95": 0.04950064420700073,
+    "0.99": 0.09531018137931824
+  },
+  "train_zero_by_price": [
+    {
+      "previous_close_from": 0,
+      "previous_close_to_exclusive": 5,
+      "rows": 33321,
+      "exact_zero_rate": 0.10056720986765103,
+      "zero_rate_after_tick_rounding": null
+    },
+    {
+      "previous_close_from": 5,
+      "previous_close_to_exclusive": 20,
+      "rows": 775643,
+      "exact_zero_rate": 0.047726853720074826,
+      "zero_rate_after_tick_rounding": null
+    },
+    {
+      "previous_close_from": 20,
+      "previous_close_to_exclusive": 50,
+      "rows": 1228554,
+      "exact_zero_rate": 0.032333133097934647,
+      "zero_rate_after_tick_rounding": null
+    },
+    {
+      "previous_close_from": 50,
+      "previous_close_to_exclusive": null,
+      "rows": 1352806,
+      "exact_zero_rate": 0.02375432988913414,
+      "zero_rate_after_tick_rounding": null
+    }
+  ],
+  "train_shadows": {
+    "upper_shadow": {
+      "rows": 3390324,
+      "exact_zero_rate": 0.12896024096811987,
+      "positive_quantiles": {
+        "0.01": 0.0006858409650158141,
+        "0.05": 0.0014275519642978907,
+        "0.5": 0.008207980543375015,
+        "0.95": 0.03390154987573624,
+        "0.99": 0.05560268819332119
+      }
+    },
+    "lower_shadow": {
+      "rows": 3390324,
+      "exact_zero_rate": 0.11165776486259131,
+      "positive_quantiles": {
+        "0.01": 0.0006971070542931557,
+        "0.05": 0.0014529606560245156,
+        "0.5": 0.007594973314553499,
+        "0.95": 0.029852963984012604,
+        "0.99": 0.05420045554637909
+      }
+    }
+  },
+  "train_twenty_day_reference": {
+    "paths": 20000,
+    "nonfinite_path_rate": 0.0,
+    "cumulative_log_return": {
+      "0.01": -0.3907282812538324,
+      "0.05": -0.20862795870925765,
+      "0.5": -0.004354146134573966,
+      "0.95": 0.21894652083865362,
+      "0.99": 0.3881135517300572
+    },
+    "daily_log_return": {
+      "0.01": -0.10470457546412945,
+      "0.05": -0.047439894825220104,
+      "0.5": 0.0,
+      "0.95": 0.04807917773723602,
+      "0.99": 0.09531018137931824
+    },
+    "realized_volatility": {
+      "0.01": 0.031335907155076004,
+      "0.05": 0.04524471947953406,
+      "0.5": 0.10619399939221175,
+      "0.95": 0.24204284126649048,
+      "0.99": 0.32339516444799143
+    },
+    "max_drawdown": {
+      "0.01": 0.018518518514021913,
+      "0.05": 0.029483182261877943,
+      "0.5": 0.09240489565356436,
+      "0.95": 0.25700472490458354,
+      "0.99": 0.4081133313690204
+    },
+    "absolute_return_autocorrelation": {
+      "1": 0.29842914650457225,
+      "2": 0.2805028872014009,
+      "5": 0.23707340315621706,
+      "10": 0.20988094030306442
+    }
+  },
+  "note": "Uses the supplied filtered universe and source prices. Full-period selection limits point-in-time claims."
+}
