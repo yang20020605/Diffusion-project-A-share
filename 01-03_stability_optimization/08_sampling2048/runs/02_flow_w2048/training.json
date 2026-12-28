@@ -1,0 +1,52 @@
+{
+  "config": {
+    "kind": "flow",
+    "dimensions": 1,
+    "context": 60,
+    "width": 32,
+    "mean": [
+      1.846731174737215e-05
+    ],
+    "scale": [
+      0.031014997512102127
+    ],
+    "seed": 42,
+    "train_end": "2021-12-31",
+    "val_end": "2023-12-31",
+    "train_windows": 2902768,
+    "validation_windows": 4096,
+    "train_window_limit": 0,
+    "validation_window_limit": 4096,
+    "batch_size": 128,
+    "epochs": 5,
+    "lr": 0.001,
+    "min_alpha_bar": null
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 1.347688915302119,
+      "validation_loss": 1.3428805321455002
+    },
+    {
+      "epoch": 2,
+      "training_loss": 1.2916073800427748,
+      "validation_loss": 1.3485757671296597
+    },
+    {
+      "epoch": 3,
+      "training_loss": 1.2710714657276985,
+      "validation_loss": 1.349285900592804
+    },
+    {
+      "epoch": 4,
+      "training_loss": 1.255651652755792,
+      "validation_loss": 1.3649842590093613
+    },
+    {
+      "epoch": 5,
+      "training_loss": 1.2464912375978914,
+      "validation_loss": 1.3645475469529629
+    }
+  ]
+}
