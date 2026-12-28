@@ -1,0 +1,92 @@
+{
+  "test_contexts": 128,
+  "samples_per_context": 64,
+  "sampling_steps": 25,
+  "seed": 42,
+  "price_tick_for_diagnostic": 0.01,
+  "real": {
+    "samples": 128,
+    "nonfinite_rate": 0.0,
+    "outside_8_train_sigma_rate": 0.0,
+    "quantiles": {
+      "0.01": -0.09839200213551522,
+      "0.05": -0.04088059868663549,
+      "0.5": 0.002068465983029455,
+      "0.95": 0.0505087105557322,
+      "0.99": 0.08843419775366793
+    },
+    "zero_by_price": [
+      {
+        "previous_close_from": 0,
+        "previous_close_to_exclusive": 5,
+        "rows": 2,
+        "exact_zero_rate": 0.0,
+        "zero_rate_after_tick_rounding": 0.0
+      },
+      {
+        "previous_close_from": 5,
+        "previous_close_to_exclusive": 20,
+        "rows": 38,
+        "exact_zero_rate": 0.0,
+        "zero_rate_after_tick_rounding": 0.0
+      },
+      {
+        "previous_close_from": 20,
+        "previous_close_to_exclusive": 50,
+        "rows": 41,
+        "exact_zero_rate": 0.0,
+        "zero_rate_after_tick_rounding": 0.0
+      },
+      {
+        "previous_close_from": 50,
+        "previous_close_to_exclusive": null,
+        "rows": 47,
+        "exact_zero_rate": 0.0,
+        "zero_rate_after_tick_rounding": 0.0
+      }
+    ]
+  },
+  "ddpm": {
+    "samples": 8192,
+    "nonfinite_rate": 0.0,
+    "outside_8_train_sigma_rate": 0.0006103515625,
+    "quantiles": {
+      "0.01": -0.10820629373192787,
+      "0.05": -0.05363162811845541,
+      "0.5": -0.0017508737510070205,
+      "0.95": 0.045978862792253494,
+      "0.99": 0.08286195717751987
+    },
+    "elapsed_seconds_including_encoding_and_transfer": 0.12406034767627716,
+    "zero_by_price": [
+      {
+        "previous_close_from": 0,
+        "previous_close_to_exclusive": 5,
+        "rows": 128,
+        "exact_zero_rate": 0.0,
+        "zero_rate_after_tick_rounding": 0.0546875
+      },
+      {
+        "previous_close_from": 5,
+        "previous_close_to_exclusive": 20,
+        "rows": 2432,
+        "exact_zero_rate": 0.0,
+        "zero_rate_after_tick_rounding": 0.011513157894736841
+      },
+      {
+        "previous_close_from": 20,
+        "previous_close_to_exclusive": 50,
+        "rows": 2624,
+        "exact_zero_rate": 0.0,
+        "zero_rate_after_tick_rounding": 0.004954268292682927
+      },
+      {
+        "previous_close_from": 50,
+        "previous_close_to_exclusive": null,
+        "rows": 3008,
+        "exact_zero_rate": 0.0,
+        "zero_rate_after_tick_rounding": 0.0026595744680851063
+      }
+    ]
+  }
+}
